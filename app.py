@@ -50,7 +50,7 @@ def stepper(stage):
 
 bl = load_baseline()
 
-st.title("🫀 CVD Risk Assessment Platform")
+st.title("CVD Risk Assessment Platform")
 st.caption("Upload patient risk data → logistic regression scoring → drift 'Legit Check' → auto-generated PDF report")
 
 with st.sidebar:
